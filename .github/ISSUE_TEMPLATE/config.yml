@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Báo lỗ hổng bảo mật · Report a security vulnerability
+    url: https://github.com/miteclaw/miteclaw/security/advisories/new
+    about: Không mở issue công khai cho lỗ hổng. · Never open a public issue for a vulnerability.
+  - name: Không có GitHub? Gửi e-mail · No GitHub account? E-mail us
+    url: mailto:support@miteclaw.com
+    about: support@miteclaw.com
+  - name: Quyền riêng tư · Privacy
+    url: https://miteclaw.com/privacy
+    about: Dữ liệu MiteClaw Desktop xử lý ra sao. · How MiteClaw Desktop handles data.

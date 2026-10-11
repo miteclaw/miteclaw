@@ -1,0 +1,54 @@
+name: Đề xuất chức năng · Feature request
+description: Một việc bạn muốn MiteClaw làm được. · Something you want MiteClaw to do.
+title: "[Đề xuất] "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hãy tìm xem đã có đề xuất tương tự chưa và bấm 👍 vào đó. · Search first and 👍 an existing request.
+        **Trang này công khai.** Không dán dữ liệu cá nhân. · **This page is public.** No personal data.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Khu vực · Area
+      options:
+        - "Trang chủ · Home"
+        - "Trò chuyện · Chat"
+        - "Tác tử của tôi · My Agent"
+        - "Công việc · My Work"
+        - "Thế giới · World"
+        - "Xây dựng · Build"
+        - "Thiết lập · Setup (providers, channels, MCP, settings)"
+        - "Hôm nay làm gì? · What can you do today?"
+        - "Giáo dục · Education"
+        - "Nông nghiệp · Agriculture"
+        - "Bots"
+        - "Văn phòng 3D / Arena · 3D Office / Arena"
+        - "Trợ lý hướng dẫn · Guide assistant"
+        - "Cài đặt / cập nhật · Install / update"
+        - "Khác · Other"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Bạn đang muốn làm việc gì · What are you trying to do
+      description: Kể việc thật bạn gặp, ví dụ "Mỗi tuần tôi phải …". · The real task, e.g. "Every week I have to …".
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: Hiện giờ bạn làm thế nào · How you do it today
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Bạn muốn MiteClaw làm gì · What you want MiteClaw to do
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Phiên bản đang dùng · Version you use
+      placeholder: "1.6.0"
