@@ -6,14 +6,15 @@ BẢN QUYỀN © 2026 MITECLAW TEAM. BẢO LƯU MỌI QUYỀN.
 Vui lòng đọc kỹ thỏa thuận này trước khi cài đặt hoặc sử dụng phần mềm MiteClaw Desktop ("Phần Mềm"). Các Điều khoản Sử dụng và Chính sách Quyền riêng tư hiện hành được đăng tại https://miteclaw.com/terms và https://miteclaw.com/privacy. Các quyền bắt buộc của người tiêu dùng theo pháp luật áp dụng không bị loại trừ bởi thỏa thuận này.
 
 1. CẤP QUYỀN SỬ DỤNG (LICENSE GRANT)
-MiteClaw cấp cho bạn quyền sử dụng cá nhân, phi độc quyền, không thể chuyển nhượng để cài đặt và sử dụng Phần Mềm dưới dạng phần mềm máy tính miễn phí (Freeware) trên các thiết bị thuộc quyền sở hữu hoặc kiểm soát của bạn, phục vụ cho mục đích cá nhân, học tập, nghiên cứu hoặc vận hành công việc nội bộ của doanh nghiệp.
+MiteClaw cấp cho bạn quyền sử dụng cá nhân, phi độc quyền, không thể chuyển nhượng để cài đặt và sử dụng Phần Mềm trên các thiết bị thuộc quyền sở hữu hoặc kiểm soát của bạn, phục vụ cho mục đích cá nhân, học tập, nghiên cứu hoặc vận hành công việc nội bộ của doanh nghiệp.
+Phần Mềm được dùng miễn phí cho cá nhân. Một số tính năng, dịch vụ đi kèm (ví dụ MiteClaw AI) và các gói dành cho tổ chức chỉ dùng được khi có gói trả phí còn hiệu lực, theo bảng giá và điều kiện công bố tại https://miteclaw.com/bang-gia và Điều khoản Sử dụng tại https://miteclaw.com/terms.
 
 2. MÃ NGUỒN & GIỚI HẠN SỬ DỤNG (SOURCE CODE & RESTRICTIONS)
 Quyền sử dụng và phân phối Phần Mềm tuân theo giấy phép đi kèm phiên bản bạn nhận được. Trừ phạm vi mà pháp luật bắt buộc cho phép, bạn KHÔNG ĐƯỢC PHÉP:
 a) Dịch ngược (decompile), tháo rời (disassemble), đảo ngược kỹ thuật (reverse engineer) hoặc cố gắng trích xuất mã nguồn gốc của Phần Mềm;
 b) Sửa đổi, điều chỉnh, dịch thuật hoặc tạo ra các sản phẩm phái sinh dựa trên mã nhị phân của Phần Mềm;
 c) Bán lại, cho thuê, thương mại hóa quyền cấp phép Phần Mềm hoặc mạo nhận quyền sở hữu tác giả của MiteClaw;
-d) Phân phối lại tệp cài đặt gốc trên các nền tảng khác mà không có sự đồng ý bằng văn bản từ MiteClaw Team (người dùng phải tải trực tiếp từ kênh phân phối chính thức tại https://miteclaw.com).
+d) Phân phối lại tệp cài đặt gốc trên các nền tảng khác mà không có sự đồng ý bằng văn bản từ MiteClaw Team (người dùng phải tải trực tiếp từ các kênh phân phối chính thức: https://miteclaw.com hoặc trang Releases tại https://github.com/miteclaw/miteclaw/releases).
 
 3. HỆ SINH THÁI KỸ NĂNG VÀ PLUGIN CỘNG ĐỒNG (PLUGINS & EXTENSIONS)
 Bạn được toàn quyền sáng tạo, phát triển và chia sẻ các Kỹ năng (Skills), Quy trình làm việc (Workflows) và Plugin tiện ích mở rộng theo tài liệu hướng dẫn kỹ thuật công khai của MiteClaw. Mã nguồn của các Kỹ năng / Plugin do bạn tự tạo thuộc quyền sở hữu của bạn.
