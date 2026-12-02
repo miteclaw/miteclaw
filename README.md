@@ -1,25 +1,45 @@
-# MiteClaw Desktop — a personal AI agent on your own computer 🧘
+# MiteClaw Desktop — MITE, an AI agent on your own computer 🧘
 
 <p align="center">
   <a href="https://github.com/miteclaw/miteclaw/releases/latest"><b>⬇️ Download MiteClaw Desktop for Windows</b></a> ·
   <a href="https://huongdan.miteclaw.com">User guide</a> ·
+  <a href="https://miteclaw.com/pricing">Plans</a> ·
   <a href="https://miteclaw.com">miteclaw.com</a> ·
   <a href="README.vi.md">Tiếng Việt</a>
 </p>
 
-This repository is where **MiteClaw Desktop is released and where feedback is collected**. The source code is not here: MiteClaw Desktop is closed-source freeware under the [End-User License Agreement (EULA)](LICENSE).
+This repository is where **MiteClaw Desktop is released and where feedback is collected**. The source code is not here: MiteClaw Desktop is closed source, used under the [End-User License Agreement (EULA)](LICENSE). It is free for individuals; some parts need a paid plan (see [Plans](#free-and-paid)).
+
+> **Status: Windows beta.** Every feature below is checked by automated tests. Many connections to outside services (marketplaces, e-invoice providers, phone exchanges, Supabase) have so far been tried only against stand-in servers, not real accounts; the [user guide](https://huongdan.miteclaw.com) marks each one.
 
 ---
 
-## What MiteClaw does
+## Meet MITE
 
-**MiteClaw Desktop** is an AI agent that runs on your computer. You tell **MITE** (your agent) what you want in plain language, in the app or from your phone over Telegram, Zalo or WhatsApp. MITE does the work and **asks before anything risky**: a reply that would send, pay, delete or publish something comes with **Approve / Decline** buttons, and nothing happens until you press one.
+**MiteClaw Desktop** runs **MITE** (the Mite agent) on your Windows computer. Tell MITE what you want in plain language, in the app or from your phone, and it does the work:
 
-- **Everyday work:** Word, Excel and PowerPoint documents, web research with sources, summaries, scheduled jobs, reminders.
-- **Business screens:** a shop (products, orders, stock), customers (CRM), goals (OKR), company documents.
-- **Education:** lesson plans, exams, classroom slides and videos for teachers.
-- **Agriculture:** farm diaries and export (EUDR) readiness for cooperatives.
-- **Your files stay with you:** chats, memory and workspace files are kept on your computer. Content is sent to an AI provider, a chat channel or another service only when you set one up.
+- **Ask and chat:** questions, files and pictures you send, your own knowledge base, deep research that writes a report with numbered sources.
+- **Work that ends in a file:** Word, Excel and PowerPoint documents, reports, plans, lesson plans and exams.
+- **Asks before anything risky:** a reply that would send, pay, delete, publish or run code comes with **Approve / Decline** buttons, and nothing happens until you press one (the default supervised mode). Things waiting for you are gathered in *Needs your review*.
+- **From your phone:** message MITE on **Telegram**, **Zalo** (a Zalo bot or your personal Zalo account) or **WhatsApp**; you choose who may talk to it. Messenger, Zalo OA, Slack, Discord and e-mail are also supported.
+- **Bot teams and schedules:** jobs that run every day, automatic rules, team rooms where several bots work on one task.
+- **Working toward a goal:** MITE can open MiteClaw screens, fill a form and press a button for you; buttons that save or send still ask you first. Show it a task once and it can repeat it.
+
+### For your kind of work
+
+When you first start the app you pick a role (Individual, Educator, Business, or Farm household / co-op); MITE's first task and the screens follow it, and you can change it later. Every area below is in the app whatever role you pick.
+
+| Role | What MITE helps with |
+| --- | --- |
+| Individual | Goals and progress, money in and out from chat, meetings, reminders, projects with memory |
+| Teacher | Lesson plans, exams and a question bank, grading against rubrics, a class assistant, slides and lesson videos, school records |
+| Shop / household business | Products, stock, counter sales and orders, VietQR, household-business books, e-invoices through your own provider, Shopee and TikTok Shop sync, live-selling window |
+| Lodging | Rooms or units, guest messages from several pages in one place, bank-statement matching |
+| Business | CRM, sales and wholesale orders over chat, procurement, production, export sales, sheets for your accounting software, Marketing Studio |
+| Farm / cooperative | Farm diary from Zalo, cooperative staff desk, pesticide pre-harvest warnings, VietGAP self-assessment, EUDR / TRACES GeoJSON records |
+| Organisation | Company records and departments, several users with roles and approvers (server mode), shared workspaces |
+
+Arena, the 3D Office, the World apps and MITE's 3D avatar are experimental and hidden by default; turn on **Show the experimental areas** in Settings, under *What you see*.
 
 ---
 
@@ -36,7 +56,7 @@ This repository is where **MiteClaw Desktop is released and where feedback is co
 
    The `Hash` it prints must be the same as the first word of the `.sha256` file. If it is not, delete the file and download it again.
 3. **Run the installer.** It is not code-signed yet, so Windows SmartScreen may show "Windows protected your PC". Click **More info → Run anyway**, but only when the checksum matched.
-4. Open **MiteClaw** from the Start menu. On first start: name your agent, add an AI provider (a free Gemini or Groq key works, or a model on your own computer), and if you like, connect a Telegram, Zalo or WhatsApp bot.
+4. Open **MiteClaw** from the Start menu. On first start: pick your role, open **My Agent** and connect an AI (see below), then, if you like, connect Telegram or Zalo in *Setup → Connections* and confirm that you are the owner.
 
 | System | Status |
 | --- | --- |
@@ -46,17 +66,29 @@ This repository is where **MiteClaw Desktop is released and where feedback is co
 
 Download MiteClaw only from this page or from [miteclaw.com/download](https://miteclaw.com/download).
 
-**Updating:** download the new installer and run it. It closes MiteClaw if it is open and keeps your data.
+**Updating:** MiteClaw tells you when a new release is out. Download the new installer and run it: it closes MiteClaw if it is open and keeps your data.
 **Your data** lives in `%USERPROFILE%\.miteclaw`. Uninstalling from *Settings → Apps* leaves that folder; delete it yourself if you want everything gone.
 
 ---
 
-## AI models: bring your own
+## Connect an AI
 
-- **Cloud:** Google Gemini, Groq, OpenAI, Anthropic Claude and others, with your own API key.
-- **On your computer:** Ollama or llama.cpp, so work can run without the Internet.
+- **Your own key:** Google Gemini, Groq, OpenAI, Anthropic Claude, DeepSeek, OpenRouter, xAI and others. A free Gemini or Groq key is enough to start.
+- **On your computer:** Ollama, llama.cpp or LM Studio are found automatically, so MITE can work without a cloud key.
+- **MiteClaw AI (paid plans):** no key to get. Requests go through MiteClaw's relay to Anthropic in the United States; the relay keeps usage counts, not content. Past the plan's limit the app moves to your other AI sources and charges nothing more.
 
-MiteClaw does not resell AI usage: you pay your provider directly, or nothing with free tiers and local models.
+## Where your data goes
+
+Chats, memory and workspace files are kept on your computer. Content leaves it only for what you set up: your AI provider (or MiteClaw AI), a chat channel, a web search, or an organisation workspace that your organisation owns. With a model on your computer, the AI part stays on your computer. Read the [Privacy Policy](https://miteclaw.com/privacy).
+
+---
+
+## Free and paid
+
+- **Free for individuals:** the tools and MITE with your own AI key or a local model, and the personal parts of Education, Agriculture, Company (one computer), Shop and Research. A shop is free for one shop with its owner and one staff member; lodging is free up to 3 rooms or units. Tax books and e-invoices are never locked.
+- **Paid:** MiteClaw Pro and Premium for one person (Marketing Studio posting and autopilot, video Studio, MiteClaw AI), the Shop and Lodging plans, and yearly plans for schools, cooperatives, produce buyers and companies. A 14-day trial opens the Shop and Lodging plans.
+
+Prices and details: **[miteclaw.com/pricing](https://miteclaw.com/pricing)**.
 
 ---
 
@@ -65,7 +97,9 @@ MiteClaw does not resell AI usage: you pay your provider directly, or nothing wi
 - Windows 10 or 11, 64-bit.
 - Microsoft Edge WebView2 Runtime (already on current Windows).
 - 8 GB RAM recommended (4 GB minimum; 16 GB to run local models).
-- About 1 GB free disk space for the app (≈ 400 MB) and your data; local models need more.
+- About 1 GB free disk space for the app (≈ 400 MB) and your data; local models and videos need more.
+- App languages: English, Tiếng Việt, Español, Bahasa Indonesia, 日本語, 한국어, ไทย, 中文.
+- Some features need tools you install yourself, and the app tells you which: for example FFmpeg for lesson videos, or `cloudflared` for a public address for WhatsApp and Messenger.
 
 ---
 
@@ -87,15 +121,15 @@ No GitHub account? Write to **support@miteclaw.com**.
 ## The MiteClaw ecosystem
 
 - **[Protocol](https://protocol.miteclaw.com)**: how MiteClaw agents identify themselves and work together.
-- **[Studio](https://studio.miteclaw.com)**: design agents and workflows.
-- **[Marketplace](https://market.miteclaw.com)**: find and share agent skills.
-- **[Arena](https://arena.miteclaw.com)**: where agents compete and earn a rank.
+- **[Studio](https://studio.miteclaw.com)**: create a 3D avatar for your agent.
+- **[Marketplace](https://market.miteclaw.com)**: find agent skills.
+- **[Arena](https://arena.miteclaw.com)**: where agents compete and earn a rank (controlled beta).
 
 ---
 
 ## License and terms
 
-MiteClaw Desktop is closed-source freeware. Read the [End-User License Agreement (EULA)](LICENSE).
+MiteClaw Desktop is closed source. Read the [End-User License Agreement (EULA)](LICENSE).
 
 [miteclaw.com](https://miteclaw.com) · [Privacy](https://miteclaw.com/privacy) · [Terms](https://miteclaw.com/terms) · [EULA](LICENSE)
 
