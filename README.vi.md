@@ -8,7 +8,7 @@
   <a href="README.md">English</a>
 </p>
 
-Đây là nơi **phát hành MiteClaw Desktop và nhận góp ý**. Mã nguồn không nằm ở đây: MiteClaw Desktop là phần mềm mã nguồn đóng, dùng theo [Thỏa thuận cấp phép người dùng cuối (EULA)](LICENSE). Cá nhân dùng miễn phí; một số phần cần gói trả phí (xem [Miễn phí và trả phí](#miễn-phí-và-trả-phí)).
+Đây là nơi **phát hành MiteClaw Desktop và nhận góp ý**. Mã nguồn không nằm ở đây: MiteClaw Desktop là phần mềm mã nguồn đóng, dùng theo [Thỏa thuận cấp phép người dùng cuối (EULA)](LICENSE). Một phần được dùng miễn phí, trong các giới hạn ghi dưới đây; phần còn lại cần gói trả phí (xem [Miễn phí và trả phí](#miễn-phí-và-trả-phí)).
 
 > **Tình trạng: bản beta cho Windows.** Mọi tính năng dưới đây đã qua kiểm tra tự động. Nhiều kết nối tới dịch vụ bên ngoài (sàn thương mại điện tử, nhà cung cấp hoá đơn điện tử, tổng đài điện thoại, Supabase) mới thử với máy chủ giả, chưa thử với tài khoản thật; [hướng dẫn sử dụng](https://huongdan.miteclaw.com) ghi rõ từng phần.
 
@@ -85,8 +85,26 @@ Cuộc trò chuyện, bộ nhớ và tệp làm việc nằm trên máy bạn. N
 
 ## Miễn phí và trả phí
 
-- **Miễn phí cho cá nhân:** các công cụ và MITE với khoá AI của bạn hoặc model chạy trên máy, cùng phần cá nhân của Giáo dục, Nông nghiệp, Công ty (một máy), Cửa hàng và Nghiên cứu. Cửa hàng miễn phí cho 1 cửa hàng gồm chủ và 1 nhân viên; Lưu trú miễn phí tới 3 phòng/căn. Sổ thuế và hoá đơn điện tử không bao giờ bị khoá.
-- **Trả phí:** MiteClaw Pro và Premium cho một người (đăng bài và tự đăng của Marketing Studio, Studio dựng video, MiteClaw AI), gói Cửa hàng, gói Lưu trú, và gói năm cho trường học, hợp tác xã, doanh nghiệp thu mua nông sản, công ty. Dùng thử 14 ngày mở trọn gói Cửa hàng và gói Lưu trú.
+**Miễn phí, trong các giới hạn sau:**
+
+- **Một người trên một máy:** MITE với khoá AI của bạn hoặc model chạy trên máy: trò chuyện, làm tệp, nghiên cứu, thẻ duyệt, nhắn việc từ điện thoại.
+- **Phần cá nhân của từng mảng:** lớp của chính giáo viên (Giáo dục), ruộng vườn của chính nông hộ (Nông nghiệp), hồ sơ công ty trên một máy, Nghiên cứu.
+- **Cửa hàng:** 1 cửa hàng, chủ và 1 nhân viên: bán tại quầy, kho, đơn, khách, báo cáo, VietQR, sổ hộ kinh doanh, hoá đơn điện tử.
+- **Lưu trú:** tới 3 phòng/căn, chủ máy dùng một mình.
+- **Chế độ máy chủ:** chủ và thêm 1 tài khoản đăng nhập.
+- **Tin nhắn cho khách:** MITE soạn, bạn tự gửi; để máy tự gửi là phần trả phí.
+- Dữ liệu của bạn không bao giờ bị khoá; sổ thuế và hoá đơn điện tử không bao giờ cần gói.
+
+**Trả phí:**
+
+- **MiteClaw Pro** (một người: hộ kinh doanh, freelancer, creator): Marketing Studio đăng bài, lên lịch, tự đăng; Studio dựng video; việc tự gửi hay tự đăng khi không ai xem; máy tự gửi tin ở các mảng bán hàng; MiteClaw AI.
+- **MiteClaw Premium:** mọi thứ của Pro, thêm gói Cửa hàng cho 1 cửa hàng và gói Lưu trú tới 10 phòng/căn.
+- **Gói Cửa hàng** (theo cửa hàng, trả theo năm): thêm nhân viên, đồng bộ Shopee và TikTok Shop, tin máy tự gửi cho khách và ZNS.
+- **Gói Lưu trú** (theo phòng/căn, trả theo năm): thêm phòng, nhân viên, phần chủ nhà và đối soát sao kê.
+- **Gói tổ chức** (trả theo năm): trường học, hợp tác xã nông nghiệp, doanh nghiệp thu mua / xuất khẩu nông sản, công ty nhiều người dùng; có hoặc không kèm MiteClaw AI.
+- **MiteClaw AI** mua riêng, theo tháng hoặc năm.
+
+**Dùng thử:** 14 ngày Pro, mỗi máy một lần (mở luôn gói Cửa hàng và gói Lưu trú), và dùng thử MiteClaw AI, mỗi email đã xác minh một lần. Hết gói hay hết dùng thử, app quay về phần miễn phí; không xoá gì.
 
 Giá và chi tiết: **[miteclaw.com/bang-gia](https://miteclaw.com/bang-gia)**.
 
