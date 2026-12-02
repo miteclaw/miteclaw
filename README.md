@@ -51,7 +51,7 @@ Arena, the 3D Office, the World apps and MITE's 3D avatar are experimental and h
 2. **Check the file** before you run it. In PowerShell, in your Downloads folder:
 
    ```powershell
-   Get-FileHash .\MiteClaw-Setup-1.6.0.exe -Algorithm SHA256
+   Get-FileHash .\MiteClaw-Setup-*.exe -Algorithm SHA256
    ```
 
    The `Hash` it prints must be the same as the first word of the `.sha256` file. If it is not, delete the file and download it again.

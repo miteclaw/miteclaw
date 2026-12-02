@@ -51,7 +51,7 @@ Lần đầu mở app, bạn chọn vai (Cá nhân, Giáo viên, Kinh doanh ho�
 2. **Kiểm tra tệp** trước khi chạy. Mở PowerShell trong thư mục Downloads và gõ:
 
    ```powershell
-   Get-FileHash .\MiteClaw-Setup-1.6.0.exe -Algorithm SHA256
+   Get-FileHash .\MiteClaw-Setup-*.exe -Algorithm SHA256
    ```
 
    Dòng `Hash` in ra phải giống chữ đầu tiên trong tệp `.sha256`. Nếu khác, hãy xoá tệp và tải lại.
