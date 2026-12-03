@@ -61,8 +61,21 @@ Lần đầu mở app, bạn chọn vai (Cá nhân, Giáo viên, Kinh doanh ho�
 | Hệ điều hành | Tình trạng |
 | --- | --- |
 | Windows 10 / 11 (64-bit) | ✅ `MiteClaw-Setup-<phiên bản>.exe` |
+| Linux x86-64 | 🧪 Thử nghiệm: `miteclaw-desktop-linux-amd64.AppImage` hoặc `.tar.gz` (xem dưới) |
 | macOS | Chưa có |
-| Linux | Chưa có |
+
+### Linux (thử nghiệm)
+
+Bản Linux mới thử trên Ubuntu sạch (22.04, 24.04, 26.04) với màn hình ảo, chưa thử trên máy có màn hình thật, và chưa ký số. Tải tệp `.AppImage` (hoặc `.tar.gz`) cùng tệp `.sha256` cùng tên, rồi:
+
+```bash
+sha256sum -c miteclaw-desktop-linux-amd64.AppImage.sha256   # phải in "OK"
+sudo apt install libgtk-3-0 libwebkit2gtk-4.1-0 libfuse2     # Ubuntu 24.04: libfuse2t64
+chmod +x miteclaw-desktop-linux-amd64.AppImage
+./miteclaw-desktop-linux-amd64.AppImage
+```
+
+Bản `.tar.gz`: giải nén rồi chạy `./miteclaw-desktop`. Dữ liệu nằm ở `~/.miteclaw`. Bản Linux **không có** gói dựng video (VE Runtime), khay hệ thống, Khám máy và công cụ đọc cửa sổ ngoài app; Zalo cá nhân và lớp học tương tác cần bạn tự cài Node.js LTS. Khi có bản mới, tải tệp Linux mới ở trang Releases rồi thay tệp cũ (bộ cài `.exe` chỉ dành cho Windows).
 
 Chỉ tải MiteClaw từ trang này hoặc từ [miteclaw.com/download](https://miteclaw.com/download).
 

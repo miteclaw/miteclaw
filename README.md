@@ -61,8 +61,21 @@ Arena, the 3D Office, the World apps and MITE's 3D avatar are experimental and h
 | System | Status |
 | --- | --- |
 | Windows 10 / 11 (64-bit) | ✅ `MiteClaw-Setup-<version>.exe` |
+| Linux x86-64 | 🧪 Experimental: `miteclaw-desktop-linux-amd64.AppImage` or `.tar.gz` (see below) |
 | macOS | Not available yet |
-| Linux | Not available yet |
+
+### Linux (experimental)
+
+The Linux build has been tried only on clean Ubuntu (22.04, 24.04, 26.04) with a virtual display, not yet on a machine with a real screen, and it is not signed. Download the `.AppImage` (or `.tar.gz`) and the `.sha256` file of the same name, then:
+
+```bash
+sha256sum -c miteclaw-desktop-linux-amd64.AppImage.sha256   # must print "OK"
+sudo apt install libgtk-3-0 libwebkit2gtk-4.1-0 libfuse2     # Ubuntu 24.04: libfuse2t64
+chmod +x miteclaw-desktop-linux-amd64.AppImage
+./miteclaw-desktop-linux-amd64.AppImage
+```
+
+For the `.tar.gz`: extract it and run `./miteclaw-desktop`. Your data lives in `~/.miteclaw`. The Linux build does **not** include the video runtime (VE Runtime), the tray icon, the security check-up or the tool that reads windows outside the app; personal Zalo and the interactive classroom need Node.js LTS, which you install yourself. When a new release is out, download the new Linux file from Releases and replace the old one (the `.exe` installer is for Windows only).
 
 Download MiteClaw only from this page or from [miteclaw.com/download](https://miteclaw.com/download).
 
