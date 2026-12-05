@@ -8,7 +8,7 @@
   <a href="README.vi.md">Tiếng Việt</a>
 </p>
 
-This repository is where **MiteClaw Desktop is released and where feedback is collected**. The source code is not here: MiteClaw Desktop is closed source, used under the [End-User License Agreement (EULA)](LICENSE). It is free for individuals; some parts need a paid plan (see [Plans](#free-and-paid)).
+This repository is where **MiteClaw Desktop is released and where feedback is collected**. The source code is not here: MiteClaw Desktop is closed source, used under the [End-User License Agreement (EULA)](LICENSE). Part of it is free, within the limits below; the rest needs a paid plan (see [Free and paid](#free-and-paid)).
 
 > **Status: Windows beta.** Every feature below is checked by automated tests. Many connections to outside services (marketplaces, e-invoice providers, phone exchanges, Supabase) have so far been tried only against stand-in servers, not real accounts; the [user guide](https://huongdan.miteclaw.com) marks each one.
 
@@ -51,7 +51,7 @@ Arena, the 3D Office, the World apps and MITE's 3D avatar are experimental and h
 2. **Check the file** before you run it. In PowerShell, in your Downloads folder:
 
    ```powershell
-   Get-FileHash .\MiteClaw-Setup-1.6.0.exe -Algorithm SHA256
+   Get-FileHash .\MiteClaw-Setup-*.exe -Algorithm SHA256
    ```
 
    The `Hash` it prints must be the same as the first word of the `.sha256` file. If it is not, delete the file and download it again.
@@ -75,7 +75,7 @@ Download MiteClaw only from this page or from [miteclaw.com/download](https://mi
 
 - **Your own key:** Google Gemini, Groq, OpenAI, Anthropic Claude, DeepSeek, OpenRouter, xAI and others. A free Gemini or Groq key is enough to start.
 - **On your computer:** Ollama, llama.cpp or LM Studio are found automatically, so MITE can work without a cloud key.
-- **MiteClaw AI (paid plans):** no key to get. Requests go through MiteClaw's relay to Anthropic in the United States; the relay keeps usage counts, not content. Past the plan's limit the app moves to your other AI sources and charges nothing more.
+- **MiteClaw AI:** no key to get. Its allowance is counted in **credits** (1,000 credits ≈ USD 1; an average task uses about 5; hard tasks and stronger models use more). It comes with Pro, Premium and the trial, or as its own add-on. Requests go through MiteClaw's relay to Anthropic in the United States; the relay keeps usage counts, not content. When the credits run out the app moves to your other AI sources and charges nothing more.
 
 ## Where your data goes
 
@@ -85,8 +85,34 @@ Chats, memory and workspace files are kept on your computer. Content leaves it o
 
 ## Free and paid
 
-- **Free for individuals:** the tools and MITE with your own AI key or a local model, and the personal parts of Education, Agriculture, Company (one computer), Shop and Research. A shop is free for one shop with its owner and one staff member; lodging is free up to 3 rooms or units. Tax books and e-invoices are never locked.
-- **Paid:** MiteClaw Pro and Premium for one person (Marketing Studio posting and autopilot, video Studio, MiteClaw AI), the Shop and Lodging plans, and yearly plans for schools, cooperatives, produce buyers and companies. A 14-day trial opens the Shop and Lodging plans.
+**Free, within these limits:**
+
+- **One person on one computer:** MITE with your own AI key or a local model: chat, files, research, approval cards, messages from your phone; plus a small free MiteClaw AI allowance each month.
+- **The personal part of each area:** a teacher's own classes (Education), a farm household's own fields (Agriculture), company records on one computer, Research.
+- **Shop:** one shop, the owner and one staff member: counter sales, stock, orders, customers, reports, VietQR, household-business books, e-invoices.
+- **Lodging:** up to 3 rooms or units, the owner working alone.
+- **Server mode:** the owner and one more sign-in account.
+- **Messages to customers:** MITE drafts them and you send them yourself; the machine sending them on its own is paid.
+- **MITE's browser:** every step that types or clicks asks you first, up to 10 a day.
+- Your data is never locked, and the tax books and e-invoices never need a plan.
+
+**Plans for one person:**
+
+| | Go | Pro | Premium |
+| --- | --- | --- | --- |
+| Marketing Studio posting, scheduling and autopilot; video Studio; jobs that send or publish on their own; machine-sent messages in the sales areas | ✅ (server video: 10 a month) | ✅ | ✅ |
+| MiteClaw AI | ➖ your own key, a local model, or the MiteClaw AI add-on | 5,000 credits a month | 8,000 credits a month |
+| Shop plan for one shop, Lodging plan up to 10 rooms | ➖ | ➖ | ✅ |
+| Computers | 1 | 2 | 3 |
+
+**Other plans:**
+
+- **Shop plan** (per shop, yearly): more staff, Shopee and TikTok Shop sync, machine-sent customer messages and ZNS.
+- **Lodging plan** (per room or unit, yearly): more rooms, staff, the house-owner part and bank-statement matching.
+- **Organisation plans** (yearly): schools, agricultural cooperatives, produce buyers and exporters, companies with several users; with or without MiteClaw AI.
+- **MiteClaw AI add-on:** 3,000 credits a month; it opens MiteClaw AI only.
+
+**Trial:** verify your e-mail to try everything in Premium for 7 days with 1,000 credits, once per e-mail and once per computer (up to 10 posts or sends a day). When a plan or the trial ends, the app goes back to the free part; nothing is deleted.
 
 Prices and details: **[miteclaw.com/pricing](https://miteclaw.com/pricing)**.
 

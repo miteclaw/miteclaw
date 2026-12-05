@@ -8,7 +8,7 @@
   <a href="README.md">English</a>
 </p>
 
-Đây là nơi **phát hành MiteClaw Desktop và nhận góp ý**. Mã nguồn không nằm ở đây: MiteClaw Desktop là phần mềm mã nguồn đóng, dùng theo [Thỏa thuận cấp phép người dùng cuối (EULA)](LICENSE). Cá nhân dùng miễn phí; một số phần cần gói trả phí (xem [Miễn phí và trả phí](#miễn-phí-và-trả-phí)).
+Đây là nơi **phát hành MiteClaw Desktop và nhận góp ý**. Mã nguồn không nằm ở đây: MiteClaw Desktop là phần mềm mã nguồn đóng, dùng theo [Thỏa thuận cấp phép người dùng cuối (EULA)](LICENSE). Một phần được dùng miễn phí, trong các giới hạn ghi dưới đây; phần còn lại cần gói trả phí (xem [Miễn phí và trả phí](#miễn-phí-và-trả-phí)).
 
 > **Tình trạng: bản beta cho Windows.** Mọi tính năng dưới đây đã qua kiểm tra tự động. Nhiều kết nối tới dịch vụ bên ngoài (sàn thương mại điện tử, nhà cung cấp hoá đơn điện tử, tổng đài điện thoại, Supabase) mới thử với máy chủ giả, chưa thử với tài khoản thật; [hướng dẫn sử dụng](https://huongdan.miteclaw.com) ghi rõ từng phần.
 
@@ -51,7 +51,7 @@ Lần đầu mở app, bạn chọn vai (Cá nhân, Giáo viên, Kinh doanh ho�
 2. **Kiểm tra tệp** trước khi chạy. Mở PowerShell trong thư mục Downloads và gõ:
 
    ```powershell
-   Get-FileHash .\MiteClaw-Setup-1.6.0.exe -Algorithm SHA256
+   Get-FileHash .\MiteClaw-Setup-*.exe -Algorithm SHA256
    ```
 
    Dòng `Hash` in ra phải giống chữ đầu tiên trong tệp `.sha256`. Nếu khác, hãy xoá tệp và tải lại.
@@ -75,7 +75,7 @@ Chỉ tải MiteClaw từ trang này hoặc từ [miteclaw.com/download](https:/
 
 - **Khoá của bạn:** Google Gemini, Groq, OpenAI, Anthropic Claude, DeepSeek, OpenRouter, xAI và các nhà cung cấp khác. Khoá Gemini hay Groq miễn phí là đủ để bắt đầu.
 - **Trên máy:** app tự tìm Ollama, llama.cpp hay LM Studio, nên MITE làm việc được mà không cần khoá trên mạng.
-- **MiteClaw AI (gói trả phí):** không cần tự lấy khoá. Yêu cầu đi qua máy chủ chuyển tiếp của MiteClaw tới Anthropic ở Mỹ; máy chủ này chỉ giữ số lượt dùng, không giữ nội dung. Hết hạn mức của gói, app chuyển sang nguồn AI khác của bạn và không tính thêm tiền.
+- **MiteClaw AI:** không cần tự lấy khoá. Hạn mức tính bằng **credit** (1.000 credit ≈ 1 USD; một việc trung bình tốn khoảng 5 credit; việc khó hoặc model mạnh tốn nhiều hơn). Có sẵn trong Pro, Premium và bản dùng thử, hoặc mua riêng gói MiteClaw AI. Yêu cầu đi qua máy chủ chuyển tiếp của MiteClaw tới Anthropic ở Mỹ; máy chủ này chỉ giữ số lượt dùng, không giữ nội dung. Hết credit, app chuyển sang nguồn AI khác của bạn và không tính thêm tiền.
 
 ## Dữ liệu của bạn đi đâu
 
@@ -85,8 +85,34 @@ Cuộc trò chuyện, bộ nhớ và tệp làm việc nằm trên máy bạn. N
 
 ## Miễn phí và trả phí
 
-- **Miễn phí cho cá nhân:** các công cụ và MITE với khoá AI của bạn hoặc model chạy trên máy, cùng phần cá nhân của Giáo dục, Nông nghiệp, Công ty (một máy), Cửa hàng và Nghiên cứu. Cửa hàng miễn phí cho 1 cửa hàng gồm chủ và 1 nhân viên; Lưu trú miễn phí tới 3 phòng/căn. Sổ thuế và hoá đơn điện tử không bao giờ bị khoá.
-- **Trả phí:** MiteClaw Pro và Premium cho một người (đăng bài và tự đăng của Marketing Studio, Studio dựng video, MiteClaw AI), gói Cửa hàng, gói Lưu trú, và gói năm cho trường học, hợp tác xã, doanh nghiệp thu mua nông sản, công ty. Dùng thử 14 ngày mở trọn gói Cửa hàng và gói Lưu trú.
+**Miễn phí, trong các giới hạn sau:**
+
+- **Một người trên một máy:** MITE với khoá AI của bạn hoặc model chạy trên máy: trò chuyện, làm tệp, nghiên cứu, thẻ duyệt, nhắn việc từ điện thoại; kèm một hạn mức MiteClaw AI miễn phí nhỏ mỗi tháng.
+- **Phần cá nhân của từng mảng:** lớp của chính giáo viên (Giáo dục), ruộng vườn của chính nông hộ (Nông nghiệp), hồ sơ công ty trên một máy, Nghiên cứu.
+- **Cửa hàng:** 1 cửa hàng, chủ và 1 nhân viên: bán tại quầy, kho, đơn, khách, báo cáo, VietQR, sổ hộ kinh doanh, hoá đơn điện tử.
+- **Lưu trú:** tới 3 phòng/căn, chủ máy dùng một mình.
+- **Chế độ máy chủ:** chủ và thêm 1 tài khoản đăng nhập.
+- **Tin nhắn cho khách:** MITE soạn, bạn tự gửi; để máy tự gửi là phần trả phí.
+- **Trình duyệt của MITE:** mỗi bước gõ hay bấm đều hỏi bạn trước, tối đa 10 lần mỗi ngày.
+- Dữ liệu của bạn không bao giờ bị khoá; sổ thuế và hoá đơn điện tử không bao giờ cần gói.
+
+**Gói cho một người:**
+
+| | Go | Pro | Premium |
+| --- | --- | --- | --- |
+| Marketing Studio đăng bài, lên lịch, tự đăng; Studio dựng video; việc tự gửi hay tự đăng; máy tự gửi tin ở các mảng bán hàng | ✅ (dựng video trên máy chủ: 10 lượt/tháng) | ✅ | ✅ |
+| MiteClaw AI | ➖ dùng khoá riêng, model trên máy, hoặc mua thêm gói MiteClaw AI | 5.000 credit/tháng | 8.000 credit/tháng |
+| Gói Cửa hàng 1 cửa hàng, gói Lưu trú tới 10 phòng/căn | ➖ | ➖ | ✅ |
+| Số máy | 1 | 2 | 3 |
+
+**Gói khác:**
+
+- **Gói Cửa hàng** (theo cửa hàng, trả theo năm): thêm nhân viên, đồng bộ Shopee và TikTok Shop, tin máy tự gửi cho khách và ZNS.
+- **Gói Lưu trú** (theo phòng/căn, trả theo năm): thêm phòng, nhân viên, phần chủ nhà và đối soát sao kê.
+- **Gói tổ chức** (trả theo năm): trường học, hợp tác xã nông nghiệp, doanh nghiệp thu mua / xuất khẩu nông sản, công ty nhiều người dùng; có hoặc không kèm MiteClaw AI.
+- **Gói MiteClaw AI** mua thêm: 3.000 credit/tháng; chỉ mở MiteClaw AI.
+
+**Dùng thử:** xác minh email để dùng toàn bộ Premium trong 7 ngày, kèm 1.000 credit, mỗi email và mỗi máy một lần (tối đa 10 lượt đăng hay gửi mỗi ngày). Hết gói hay hết dùng thử, app quay về phần miễn phí; không xoá gì.
 
 Giá và chi tiết: **[miteclaw.com/bang-gia](https://miteclaw.com/bang-gia)**.
 
